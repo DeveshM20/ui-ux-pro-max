@@ -1,0 +1,35 @@
+{
+  "name": "ui-ux-pro-max-cli",
+  "version": "1.0.0",
+  "description": "Give any AI coding assistant a senior product-designer's eye. Installs a UI/UX design ruleset into your project for Claude Code, Cursor, Windsurf, Copilot, and more.",
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "cli",
+    "ai",
+    "claude",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "agent-rules"
+  ],
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "uipro": "bin/uipro.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
